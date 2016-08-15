@@ -1,0 +1,1 @@
+If any issues arise during installation or use of SSUnique please submit a bug report or contact me directly.
