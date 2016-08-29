@@ -1,4 +1,6 @@
-SSUnique is designed to run in a Linux environment and was developed and tested in Ubuntu 14.04 LTS and 16.04 LTS. It has additionally been tested and is functional in Mac OSX. The pipeline has several software dependencies to be fully functional:
+SSUnique is designed to run in a Linux environment and was developed and tested in Ubuntu 14.04 LTS and 16.04 LTS. It has additionally been tested and is functional in Mac OSX. The scripts used in SSUnique can be cloned or downloaded directly from the repository.
+
+The pipeline has several software dependencies to be fully functional:
 
 - [FastTree] (http://www.microbesonline.org/fasttree) (tested with v. 2.1.3 SSE3)
 - [infernal] (http://eddylab.org/infernal/)  (tested with v. 1.1.1)
@@ -6,7 +8,7 @@ SSUnique is designed to run in a Linux environment and was developed and tested 
 - [base R] (https://www.r-project.org/) (R >= v. 3.2)
 - [HMMER] (http://hmmer.org/) (v. 3.1)
 
-These can be installed manually or using the install script in the repository (https://github.com/neufeld/SSUnique). Depending on your setup you may need to use the sudo command with the base_check.sh script:
+These can each be installed manually or using the install script in the repository (https://github.com/neufeld/SSUnique). Depending on your setup you may need to use the sudo command with the base_check.sh script:
 
 ```shell
 chmod u+x base_check.sh
