@@ -15,6 +15,16 @@ chmod u+x base_check.sh
 ./base_check.sh 
 ```
 
+Additionally, several R packages are required and can be installed within R (see documentation [here](https://cran.r-project.org/doc/manuals/r-release/R-admin.html#Installing-packages)).
+- ape
+- biom
+- optparse
+- ggplot2
+- reshape
+- [Biostrings] (https://bioconductor.org/packages/release/bioc/html/Biostrings.html)
+- [phyloseq] (https://bioconductor.org/packages/release/bioc/html/phyloseq.html)
+
+
 SSUnique merges unclassified sequences with a reference data set in order to provide a phylogenetic placement of those unclassified OTU sequences. This reference data set can be any set of sequences aligned by infernal. By default, SSUnique can download and prepare SILVA Living Tree Project reference data for general use in bacterial 16S rRNA gene amplicon studies. Again, depending on your setup you may need to use the sudo command with the reference_data.sh script:
 
 ```shell
