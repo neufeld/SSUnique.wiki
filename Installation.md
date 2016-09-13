@@ -8,7 +8,7 @@ The pipeline has several software dependencies to be fully functional:
 - [base R] (https://www.r-project.org/) (R >= v. 3.2)
 - [HMMER] (http://hmmer.org/) (v. 3.1)
 
-These can each be installed manually or using the install script in the repository (https://github.com/neufeld/SSUnique). Depending on your setup you may need to use the sudo command with the base_check.sh script:
+These can each be installed manually or using the install script in the repository (https://github.com/neufeld/SSUnique). Depending on your setup you may need to use the sudo command with the ``base_check.sh`` script:
 
 ```shell
 chmod u+x base_check.sh
@@ -25,7 +25,7 @@ Additionally, several R packages are required and can be installed within R (see
 - [phyloseq] (https://bioconductor.org/packages/release/bioc/html/phyloseq.html)
 
 
-SSUnique merges unclassified sequences with a reference data set in order to provide a phylogenetic placement of those unclassified OTU sequences. This reference data set can be any set of sequences aligned by infernal. By default, SSUnique can download and prepare SILVA Living Tree Project reference data for general use in bacterial 16S rRNA gene amplicon studies. Again, depending on your setup you may need to use the sudo command with the reference_data.sh script:
+SSUnique merges unclassified sequences with a reference data set in order to provide a phylogenetic placement of those unclassified OTU sequences. This reference data set can be any set of sequences aligned by infernal. By default, SSUnique can download and prepare SILVA Living Tree Project reference data for general use in bacterial 16S rRNA gene amplicon studies. Again, depending on your setup you may need to use the ``sudo`` command with the ``reference_data.sh`` script:
 
 ```shell
 chmod u+x reference_data.sh
