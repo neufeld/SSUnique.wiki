@@ -2,6 +2,6 @@ Sample data for testing purposes can be found in the testing/ folder included in
 
 To prepare (unzip) the sample data before use:
 
-```{shell}
+```{bash}
 gunzip testing/*.gz
 ```
