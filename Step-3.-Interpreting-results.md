@@ -4,13 +4,14 @@ Plots
 -----
 
 Alignments (.afa) and Clades (.tre)
------------------------
+-----------------------------------
 
 Alignment HMMs
 --------------
 Each novel alignment is used by ``hmmer`` to build a nucleotide HMM that can be used to query a different data source for a genomic or metagenomic context for the novel clade (i.e., identifying contigs in an assembled metagenome that correspond to the novel clade identified by SSUnique). 
 
-To run such a search:
+To run such a search using ``nhmmer``:
+
 ```{bash}
-nhmmer -o novel_clade_search.output 
+nhmmer -o novel_clade_nhmmer.output novel_clade_model.hmm contigs.fa
 ```
