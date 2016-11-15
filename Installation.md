@@ -8,7 +8,7 @@ The pipeline has several software dependencies to be fully functional:
 - [base R] (https://www.r-project.org/) (R >= v. 3.2)
 - [HMMER] (http://hmmer.org/) (v. 3.1)
 
-These can each be installed manually or using the install script in the repository (https://github.com/neufeld/SSUnique). Depending on your setup you may need to use the sudo command with the ``base_check.sh`` script:
+These can each be installed manually or using the install scripts in the repository (https://github.com/neufeld/SSUnique). Depending on your setup you may need to use the sudo command with the ``base_check.sh`` script:
 
 ```shell
 chmod u+x base_check.sh
