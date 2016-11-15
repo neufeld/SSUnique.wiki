@@ -15,14 +15,15 @@ chmod u+x base_check.sh
 ./base_check.sh 
 ```
 
-Additionally, several R packages are required. These packages are installed/loaded when running SSUnique, but can be installed independently within R [documentation](https://cran.r-project.org/doc/manuals/r-release/R-admin.html#Installing-packages) and Bioconductor [documentation](https://www.bioconductor.org/install/).
-- ape
-- biom
-- optparse
-- ggplot2
-- reshape
-- [Biostrings, Bioconductor] (https://bioconductor.org/packages/release/bioc/html/Biostrings.html)
-- [phyloseq, Bioconductor] (https://bioconductor.org/packages/release/bioc/html/phyloseq.html)
+Additionally, several R packages are required. These packages are installed/loaded when running SSUnique, but can be installed independently within R [instructions](https://cran.r-project.org/doc/manuals/r-release/R-admin.html#Installing-packages) and Bioconductor (Biostrings, phyloseq) [instructions](https://www.bioconductor.org/install/).
+- [ape] (https://cran.r-project.org/web/packages/ape/index.html)
+- [biom] (https://cran.r-project.org/web/packages/biom/index.html)
+- [optparse] (https://cran.r-project.org/web/packages/optparse/index.html)
+- [ggplot2] (https://cran.r-project.org/web/packages/ggplot2/index.html)
+- [reshape] (https://cran.r-project.org/web/packages/reshape/index.html)
+- [pacman] (https://cran.r-project.org/web/packages/pacman/index.html)
+- [Biostrings] (https://bioconductor.org/packages/release/bioc/html/Biostrings.html)
+- [phyloseq] (https://bioconductor.org/packages/release/bioc/html/phyloseq.html)
 
 
 SSUnique merges unclassified sequences with a reference data set in order to provide a phylogenetic placement of those unclassified OTU sequences. This reference data set can be any set of sequences aligned by infernal. By default, SSUnique can download and prepare SILVA Living Tree Project reference data for general use in bacterial 16S rRNA gene amplicon studies. Again, depending on your setup you may need to use the ``sudo`` command with the ``reference_data.sh`` script:
