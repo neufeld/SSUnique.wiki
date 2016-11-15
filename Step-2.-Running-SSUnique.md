@@ -3,3 +3,5 @@ SSUnique can run from the command prompt invoking the ``Rscript`` command callin
 ```{bash}
 Rscript ssunique.R --biom sample_data/sample.biom --mapping sample_data/sample.mapping --sequences sample_data/sample_rep_set.fasta
 ```
+
+Various behaviours of SSUnique are defined in the ``ssunique_settings.R`` source file. These include taxonomic rank (default: Order), metadata category (default: all [combinations]), alignment model, and the reference alignment and tree. These options can be modified to suit your specific analysis.
