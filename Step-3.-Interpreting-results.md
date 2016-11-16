@@ -4,9 +4,9 @@ Plots
 -----
 The size of the points in each plot correspond to the abundance of the clade relative to the entire OTU table and the position on the y-axis corresponds to phylogenetic novelty (mean of summed branch lengths from each terminal node to the closest reference sequence).
 
-Alignments (.afa) and Clades (.tre)
------------------------------------
-An alignment and subtree corresponding to each ranked clade is output to the results directory. These can be evaluated independently (e.g., [SeaView] (http://doua.prabi.fr/software/seaview), FigTree (http://tree.bio.ed.ac.uk/software/figtree/)).
+Clade alignments (.afa) and trees (.tre)
+----------------------------------------
+An alignment and tree corresponding to each ranked clade is output to the results directory. These can be evaluated independently (e.g., [SeaView] (http://doua.prabi.fr/software/seaview), FigTree (http://tree.bio.ed.ac.uk/software/figtree/)).
 
 Alignment HMMs
 --------------
