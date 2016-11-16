@@ -1,4 +1,4 @@
-If any issues arise during installation or use of SSUnique please submit a bug report or contact me directly.
+If any issues arise during installation or use of SSUnique please submit a bug report or contact me directly. We will continue development to improve usability across platforms.
 
 Notes
 -----
