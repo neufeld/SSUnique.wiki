@@ -6,7 +6,7 @@ The size of the points in each plot correspond to the abundance of the clade rel
 
 Clade alignments (.afa) and trees (.tre)
 ----------------------------------------
-An alignment and tree corresponding to each ranked clade is output to the results directory. These can be evaluated independently (e.g., [SeaView] (http://doua.prabi.fr/software/seaview), FigTree (http://tree.bio.ed.ac.uk/software/figtree/)).
+An alignment and tree corresponding to each ranked clade is output to the results directory. These can be evaluated independently (e.g., [SeaView] (http://doua.prabi.fr/software/seaview), [FigTree] (http://tree.bio.ed.ac.uk/software/figtree/)).
 
 Alignment HMMs
 --------------
