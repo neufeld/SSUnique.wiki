@@ -1,4 +1,9 @@
-SSUnique is designed to run in a Linux environment and was developed and tested in Ubuntu 14.04 LTS and 16.04 LTS. It has additionally been tested and is functional in Mac OSX. The scripts used in SSUnique can be cloned or downloaded directly from the repository.
+SSUnique is designed to run in a Linux environment and was developed and tested in Ubuntu 14.04 LTS and 16.04 LTS. It has additionally been tested and is functional in Mac OSX. The scripts used in SSUnique can be cloned or downloaded directly from the repository. To clone the SSUnique scripts and test data, in a directory of your choosing on your local system, run:
+
+```shell
+git clone https://github.com/neufeld/SSUnique.git
+cd SSUnique
+```
 
 The pipeline has several software dependencies to be fully functional:
 
@@ -8,7 +13,7 @@ The pipeline has several software dependencies to be fully functional:
 - [base R] (https://www.r-project.org/) (R >= v. 3.2)
 - [HMMER] (http://hmmer.org/) (v. 3.1)
 
-These can each be installed manually or using the install scripts in the repository (https://github.com/neufeld/SSUnique). Depending on your setup you may need to use the sudo command with the ``base_check.sh`` script:
+These can each be installed manually or using the ``base_check.sh`` install script in the repository (https://github.com/neufeld/SSUnique). Depending on your setup you may need to use the sudo command with the ``base_check.sh`` script (note that you may be asked to confirm yes/no before installing each dependency):
 
 ```shell
 chmod u+x base_check.sh
